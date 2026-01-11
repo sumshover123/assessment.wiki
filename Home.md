@@ -8,3 +8,7 @@
 (https://sumshover123.github.io/assessment/assessment.html)
 
 https://gist.github.com
+
+## 診断結果
+
+[こちら](Results)
