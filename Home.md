@@ -6,3 +6,5 @@
 
 [こちらのリンクから遊べます]
 (https://sumshover123.github.io/assessment/assessment.html)
+
+https://gist.github.com
